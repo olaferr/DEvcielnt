@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "DevClient",
+  "version": "0.1.0",
+  "identifier": "fun.backmc.devclient",
+  "build": { "beforeDevCommand": "npm run dev", "devUrl": "http://localhost:1420", "beforeBuildCommand": "npm run build", "frontendDist": "../dist" },
+  "app": {
+    "windows": [{ "title": "DevClient", "width": 1100, "height": 700, "minWidth": 760, "minHeight": 520 }],
+    "security": { "csp": "default-src 'self'; img-src 'self' https://i.ytimg.com; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost" }
+  },
+  "bundle": { "active": true, "targets": "all", "windows": { "webviewInstallMode": { "type": "offlineInstaller" } }, "icon": ["icons/icon.png", "icons/icon.ico", "icons/icon.icns"] }
+}
